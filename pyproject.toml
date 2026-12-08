@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "screenshot-to-sheet"
+version = "0.1.0"
+description = "Telegram-to-Google-Sheets wager ingestion"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "google-api-python-client>=2.170,<3",
+  "google-auth>=2.40,<3",
+  "openai>=1.100,<3",
+  "Pillow>=11.2,<13",
+  "pydantic>=2.11,<3",
+  "python-dotenv>=1.1,<2",
+  "python-telegram-bot>=22.1,<23",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<10",
+  "ruff>=0.12,<1",
+]
+
+[project.scripts]
+screenshot-to-sheet = "slipbot.main:main"
+slipbot-evaluate = "slipbot.evaluation:main"
+slipbot-configure = "slipbot.setup_cli:main"
+slipbot-healthcheck = "slipbot.healthcheck:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/slipbot"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

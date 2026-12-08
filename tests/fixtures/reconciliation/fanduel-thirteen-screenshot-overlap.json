@@ -1,0 +1,161 @@
+{
+  "golden": {
+    "visible_card_count": 10,
+    "wagers": [
+      {
+        "selection": "ml mystics, ml lynx",
+        "stake": 250,
+        "odds": -119,
+        "bet_id": "us-nc:01eeeeeeeeeeeeeeeeeeeeeeee",
+        "grade": "Y"
+      },
+      {
+        "selection": "o11.5 dodgers/rockies, -1.5 dodgers, 1+ hits andy pages, 1+ hits shohei ohtani",
+        "stake": 300,
+        "odds": 229,
+        "bet_id": "us-nc:01ffffffffffffffffffffffff",
+        "grade": "N"
+      },
+      {
+        "selection": "hr junior caminero, hr munetaka murakami, hr zach neto, hr esmerlyn valdez, hr kyle schwarber",
+        "stake": 25,
+        "odds": 138044,
+        "bet_id": "0/1234567/0000002",
+        "grade": null
+      },
+      {
+        "selection": "u8 white sox/rangers, o7.5 angels/guardians, o7.5 padres/pirates",
+        "stake": 250,
+        "odds": 612,
+        "bet_id": "us-nc:01aaaaaaaaaaaaaaaaaaaaaaaa",
+        "grade": null
+      },
+      {
+        "selection": "ml tigers, ml padres, 1.5 white sox",
+        "stake": 250,
+        "odds": 271,
+        "bet_id": "us-nc:01dddddddddddddddddddddddd",
+        "grade": "N"
+      },
+      {
+        "selection": "ml brewers, ml fever, ml aces, ml dream",
+        "stake": 250,
+        "odds": 307,
+        "bet_id": "us-nc:01cccccccccccccccccccccccc",
+        "grade": "N"
+      },
+      {
+        "selection": "ml astros, o8.5 astros/angels, 1+ hits jeremy pena, 1+ hits yordan alvarez",
+        "stake": 200,
+        "odds": 287,
+        "bet_id": "us-nc:01bbbbbbbbbbbbbbbbbbbbbbbb",
+        "grade": "N"
+      },
+      {
+        "selection": "o10.5 athletics/twins, ml cubs, o7.5 giants/reds",
+        "stake": 250,
+        "odds": 538,
+        "bet_id": "us-nc:01jjjjjjjjjjjjjjjjjjjjjjjj",
+        "grade": null
+      },
+      {
+        "selection": "ml 3w chelsea",
+        "stake": 300,
+        "odds": -110,
+        "bet_id": "us-nc:01hhhhhhhhhhhhhhhhhhhhhhhh",
+        "grade": null
+      },
+      {
+        "selection": "o8.5 phillies/marlins, u9.5 orioles/yankees, o7.5 guardians/giants",
+        "stake": 200,
+        "odds": 555,
+        "bet_id": "us-nc:01gggggggggggggggggggggggg",
+        "grade": null
+      }
+    ]
+  },
+  "evidence": {
+    "observations": [
+      {
+        "observation_id": "s01-mystics-lynx-settled",
+        "source": {"source_id": "screenshot-01", "kind": "screenshot", "ordinal": 0, "frame_start": 0, "frame_end": 0},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "ml mystics, ml lynx", "stake": 250, "odds": -119, "bet_id": "us-nc:01eeeeeeeeeeeeeeeeeeeeeeee", "is_cash": true, "uncertain_fields": [], "evidence": "settled card explicitly won", "grade": "Y", "expected_leg_count": 2}
+      },
+      {
+        "observation_id": "s01-dodgers-sgp-settled-partial",
+        "source": {"source_id": "screenshot-01", "kind": "screenshot", "ordinal": 0, "frame_start": 0, "frame_end": 0},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "o11.5 dodgers/rockies, -1.5 dodgers, 1+ hits andy pages, 1+ hits shohei ohtani", "stake": 300, "odds": 229, "bet_id": "us-nc:01ffffffffffffffffffffffff", "is_cash": true, "uncertain_fields": [], "evidence": "settled card has losing legs and zero returned", "grade": "N", "expected_leg_count": null}
+      },
+      {
+        "observation_id": "s02-five-home-runs-open",
+        "source": {"source_id": "screenshot-02", "kind": "screenshot", "ordinal": 1, "frame_start": 1, "frame_end": 1},
+        "wager": {"event_date": "8/24/26", "book_code": "FD", "selection": "hr junior caminero, hr munetaka murakami, hr zach neto, hr esmerlyn valdez, hr kyle schwarber", "stake": 25, "odds": 138044, "bet_id": "0/1234567/0000002", "is_cash": true, "uncertain_fields": [], "evidence": "open five-leg card; footer recovered from another submitted view", "grade": null, "expected_leg_count": 5}
+      },
+      {
+        "observation_id": "s03-three-totals-open",
+        "source": {"source_id": "screenshot-03", "kind": "screenshot", "ordinal": 2, "frame_start": 2, "frame_end": 2},
+        "wager": {"event_date": "8/24/26", "book_code": "FD", "selection": "u8 white sox/rangers, o7.5 angels/guardians, o7.5 padres/pirates", "stake": 250, "odds": 612, "bet_id": "us-nc:01aaaaaaaaaaaaaaaaaaaaaaaa", "is_cash": true, "uncertain_fields": [], "evidence": "open cash parlay", "grade": null, "expected_leg_count": 3}
+      },
+      {
+        "observation_id": "s04-dodgers-sgp-settled",
+        "source": {"source_id": "screenshot-04", "kind": "screenshot", "ordinal": 3, "frame_start": 3, "frame_end": 3},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "o11.5 dodgers/rockies, -1.5 dodgers, 1+ hits andy pages, 1+ hits shohei ohtani", "stake": 300, "odds": 229, "bet_id": "us-nc:01ffffffffffffffffffffffff", "is_cash": true, "uncertain_fields": [], "evidence": "complete settled card has losing legs and zero returned", "grade": "N", "expected_leg_count": null}
+      },
+      {
+        "observation_id": "s05-tigers-parlay-settled",
+        "source": {"source_id": "screenshot-05", "kind": "screenshot", "ordinal": 4, "frame_start": 4, "frame_end": 4},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "ml tigers, ml padres, 1.5 white sox", "stake": 250, "odds": 271, "bet_id": "us-nc:01dddddddddddddddddddddddd", "is_cash": true, "uncertain_fields": [], "evidence": "settled card has losing legs and zero returned", "grade": "N", "expected_leg_count": 3}
+      },
+      {
+        "observation_id": "s06-four-moneylines-settled",
+        "source": {"source_id": "screenshot-06", "kind": "screenshot", "ordinal": 5, "frame_start": 5, "frame_end": 5},
+        "wager": {"event_date": "8/20/26", "book_code": "FD", "selection": "ml brewers, ml fever, ml aces, ml dream", "stake": 250, "odds": 307, "bet_id": "us-nc:01cccccccccccccccccccccccc", "is_cash": true, "uncertain_fields": [], "evidence": "settled card has a losing leg and zero returned", "grade": "N", "expected_leg_count": 4}
+      },
+      {
+        "observation_id": "s07-astros-sgp-settled",
+        "source": {"source_id": "screenshot-07", "kind": "screenshot", "ordinal": 6, "frame_start": 6, "frame_end": 6},
+        "wager": {"event_date": "8/20/26", "book_code": "FD", "selection": "ml astros, o8.5 astros/angels, 1+ hits jeremy pena, 1+ hits yordan alvarez", "stake": 200, "odds": 287, "bet_id": "us-nc:01bbbbbbbbbbbbbbbbbbbbbbbb", "is_cash": true, "uncertain_fields": [], "evidence": "cash bet reset wager; losing leg, void leg, and zero returned", "grade": "N", "expected_leg_count": null}
+      },
+      {
+        "observation_id": "s08-tigers-parlay-open",
+        "source": {"source_id": "screenshot-08", "kind": "screenshot", "ordinal": 7, "frame_start": 7, "frame_end": 7},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "ml tigers, ml padres, 1.5 white sox", "stake": 250, "odds": 271, "bet_id": "us-nc:01dddddddddddddddddddddddd", "is_cash": true, "uncertain_fields": [], "evidence": "same card while open", "grade": null, "expected_leg_count": 3}
+      },
+      {
+        "observation_id": "s09-three-plays-open",
+        "source": {"source_id": "screenshot-09", "kind": "screenshot", "ordinal": 8, "frame_start": 8, "frame_end": 8},
+        "wager": {"event_date": "8/24/26", "book_code": "FD", "selection": "o10.5 athletics/twins, ml cubs, o7.5 giants/reds", "stake": 250, "odds": 538, "bet_id": "us-nc:01jjjjjjjjjjjjjjjjjjjjjjjj", "is_cash": true, "uncertain_fields": [], "evidence": "open cash parlay", "grade": null, "expected_leg_count": 3}
+      },
+      {
+        "observation_id": "s10-mystics-lynx-open",
+        "source": {"source_id": "screenshot-10", "kind": "screenshot", "ordinal": 9, "frame_start": 9, "frame_end": 9},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "ml mystics, ml lynx", "stake": 250, "odds": -119, "bet_id": "us-nc:01eeeeeeeeeeeeeeeeeeeeeeee", "is_cash": true, "uncertain_fields": [], "evidence": "same card while open", "grade": null, "expected_leg_count": 2}
+      },
+      {
+        "observation_id": "s10-dodgers-sgp-open-partial",
+        "source": {"source_id": "screenshot-10", "kind": "screenshot", "ordinal": 9, "frame_start": 9, "frame_end": 9},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "o11.5 dodgers/rockies, -1.5 dodgers, 1+ hits andy pages, 1+ hits shohei ohtani", "stake": 300, "odds": 229, "bet_id": "us-nc:01ffffffffffffffffffffffff", "is_cash": true, "uncertain_fields": [], "evidence": "same card while open", "grade": null, "expected_leg_count": null}
+      },
+      {
+        "observation_id": "s11-chelsea-open",
+        "source": {"source_id": "screenshot-11", "kind": "screenshot", "ordinal": 10, "frame_start": 10, "frame_end": 10},
+        "wager": {"event_date": "8/24/26", "book_code": "FD", "selection": "ml 3w chelsea", "stake": 300, "odds": -110, "bet_id": "us-nc:01hhhhhhhhhhhhhhhhhhhhhhhh", "is_cash": true, "uncertain_fields": [], "evidence": "open soccer moneyline", "grade": null, "expected_leg_count": null}
+      },
+      {
+        "observation_id": "s11-three-plays-open-repeat",
+        "source": {"source_id": "screenshot-11", "kind": "screenshot", "ordinal": 10, "frame_start": 10, "frame_end": 10},
+        "wager": {"event_date": "8/24/26", "book_code": "FD", "selection": "o10.5 athletics/twins, ml cubs, o7.5 giants/reds", "stake": 250, "odds": 538, "bet_id": "us-nc:01jjjjjjjjjjjjjjjjjjjjjjjj", "is_cash": true, "uncertain_fields": [], "evidence": "same open card in overlapping screenshot", "grade": null, "expected_leg_count": 3}
+      },
+      {
+        "observation_id": "s12-dodgers-sgp-open",
+        "source": {"source_id": "screenshot-12", "kind": "screenshot", "ordinal": 11, "frame_start": 11, "frame_end": 11},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "o11.5 dodgers/rockies, -1.5 dodgers, 1+ hits andy pages, 1+ hits shohei ohtani", "stake": 300, "odds": 229, "bet_id": "us-nc:01ffffffffffffffffffffffff", "is_cash": true, "uncertain_fields": [], "evidence": "complete view of same card while open", "grade": null, "expected_leg_count": null}
+      },
+      {
+        "observation_id": "s13-three-totals-reset-open",
+        "source": {"source_id": "screenshot-13", "kind": "screenshot", "ordinal": 12, "frame_start": 12, "frame_end": 12},
+        "wager": {"event_date": "8/19/26", "book_code": "FD", "selection": "o8.5 phillies/marlins, u9.5 orioles/yankees, o7.5 guardians/giants", "stake": 200, "odds": 555, "bet_id": "us-nc:01gggggggggggggggggggggggg", "is_cash": true, "uncertain_fields": [], "evidence": "open cash bet reset wager", "grade": null, "expected_leg_count": 3}
+      }
+    ]
+  }
+}

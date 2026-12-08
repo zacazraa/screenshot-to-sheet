@@ -1,0 +1,64 @@
+{
+  "golden": {
+    "visible_card_count": 1,
+    "wagers": [
+      {
+        "selection": "ml tigers, mls cup whitecaps",
+        "stake": 2500,
+        "odds": 1090,
+        "bet_id": "26293829033316208",
+        "grade": null
+      }
+    ]
+  },
+  "evidence": {
+    "observations": [
+      {
+        "observation_id": "window-10-partial",
+        "source": {
+          "source_id": "window-10",
+          "kind": "screenshot",
+          "ordinal": 10,
+          "frame_start": 60,
+          "frame_end": 71
+        },
+        "wager": {
+          "event_date": "7/23/26",
+          "book_code": "FAN",
+          "selection": "ml tigers, ml 3w whitecaps",
+          "stake": 2500,
+          "odds": 1090,
+          "bet_id": null,
+          "is_cash": true,
+          "uncertain_fields": ["event_date", "selection"],
+          "evidence": "partial overlapping card view",
+          "grade": null,
+          "expected_leg_count": 2
+        }
+      },
+      {
+        "observation_id": "window-11-complete",
+        "source": {
+          "source_id": "window-11",
+          "kind": "screenshot",
+          "ordinal": 11,
+          "frame_start": 66,
+          "frame_end": 77
+        },
+        "wager": {
+          "event_date": "12/18/26",
+          "book_code": "FAN",
+          "selection": "ml tigers, mls cup whitecaps",
+          "stake": 2500,
+          "odds": 1090,
+          "bet_id": "26293829033316208",
+          "is_cash": true,
+          "uncertain_fields": [],
+          "evidence": "complete card with footer",
+          "grade": null,
+          "expected_leg_count": 2
+        }
+      }
+    ]
+  }
+}
