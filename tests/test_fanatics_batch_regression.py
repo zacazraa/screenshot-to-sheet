@@ -19,7 +19,7 @@ def test_album_continuation_reaches_model_with_its_parlay_header():
         async def request(batch_id, model, images, instructions):
             if images != paths:
                 return ParsedBatch(rejected_items=1, rejected_details=[
-                    "4-leg parlay: only 2/4 legs shown — expand and scroll all legs"
+                    "4-leg parlay: only 2/4 legs shown, expand and scroll all legs"
                 ])
             return ParsedBatch(visible_card_count=1, wagers=[ParsedWager(
                 selection="ml mirra andreeva, ml cabral/tracy, ml qinwen zheng, ml arevalo/pavic",

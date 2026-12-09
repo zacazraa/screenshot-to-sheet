@@ -614,13 +614,13 @@ class BatchMergeTests(unittest.TestCase):
         primary = ParsedBatch(
             rejected_items=2,
             rejected_details=[
-                "Bet ending 059815: player names unreadable — resend full bet",
-                "$500 +769 3-leg parlay: flag-only — resend full bet",
+                "Bet ending 059815: player names unreadable, resend full bet",
+                "$500 +769 3-leg parlay: flag-only, resend full bet",
             ],
         )
         fallback = ParsedBatch(
             rejected_items=1,
-            rejected_details=["$500 +769 3-leg parlay: flag-only — resend full bet"],
+            rejected_details=["$500 +769 3-leg parlay: flag-only, resend full bet"],
         )
 
         result = BetslipParser._reconcile_batches(primary, fallback)
@@ -629,8 +629,8 @@ class BatchMergeTests(unittest.TestCase):
         self.assertEqual(
             result.rejected_details,
             [
-                "$500 +769 3-leg parlay: flag-only — resend full bet",
-                "Bet ending 059815: player names unreadable — resend full bet",
+                "$500 +769 3-leg parlay: flag-only, resend full bet",
+                "Bet ending 059815: player names unreadable, resend full bet",
             ],
         )
 
@@ -733,15 +733,15 @@ class RejectionDetailTests(unittest.TestCase):
             odds=669,
             expected_leg_count=3,
         )]
-        details = ["$1000 +669 3-leg SGP Stack: team names unreadable — resend full bet"]
+        details = ["$1000 +669 3-leg SGP Stack: team names unreadable, resend full bet"]
 
         self.assertEqual(_reconcile_rejection_details(wagers, details), [])
 
     def test_repeated_stake_odds_rejection_labels_collapse_to_one_card(self):
         details = [
-            "$150 +5214 6-leg SGP stack: player names unreadable — resend full bet",
-            "$150 +5214 6-leg SGP stack: legs unreadable — resend full bet",
-            "$150 +5214 6-leg SGP Stack: player names unreadable — resend full bet",
+            "$150 +5214 6-leg SGP stack: player names unreadable, resend full bet",
+            "$150 +5214 6-leg SGP stack: legs unreadable, resend full bet",
+            "$150 +5214 6-leg SGP Stack: player names unreadable, resend full bet",
         ]
 
         self.assertEqual(_reconcile_rejection_details([], details), [details[0]])
@@ -768,7 +768,7 @@ class RejectionDetailTests(unittest.TestCase):
 
     def test_a_rejection_sharing_one_team_with_an_accepted_bet_is_still_reported(self):
         wagers = [ParsedWager(selection="ml yankees", stake=2000, grade=WagerGrade.WON)]
-        details = ["Yankees/Red Sox total: stake unreadable — resend full bet."]
+        details = ["Yankees/Red Sox total: stake unreadable, resend full bet."]
 
         self.assertEqual(_reconcile_rejection_details(wagers, details), details)
 
@@ -776,7 +776,7 @@ class RejectionDetailTests(unittest.TestCase):
         wagers = [ParsedWager(selection="o186.5 sun/mystics", stake=2000,
                               grade=WagerGrade.LOST,
                               bet_id="a137a343-8ae7-11f1-87a8-8b163579e427")]
-        details = ["Under 186.5: odds unreadable — resend full bet."]
+        details = ["Under 186.5: odds unreadable, resend full bet."]
 
         self.assertEqual(_reconcile_rejection_details(wagers, details), details)
 
@@ -1229,7 +1229,7 @@ class ScreenshotParsingTests(unittest.IsolatedAsyncioTestCase):
             wagers=[ParsedWager(event_date="7/31/26", selection="ml yankees", stake=100,
                                 odds=-110, bet_id="A")],
             rejected_items=1,
-            rejected_details=["Bet ending 9915: stake unreadable — resend full bet."],
+            rejected_details=["Bet ending 9915: stake unreadable, resend full bet."],
             visible_card_count=3,
         )
         parser._request = AsyncMock(return_value=dropped)
@@ -1240,7 +1240,7 @@ class ScreenshotParsingTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(rejected, 2)
         self.assertEqual(details, [
             "1 wager detected but not returned",
-            "Bet ending 9915: stake unreadable — resend full bet.",
+            "Bet ending 9915: stake unreadable, resend full bet.",
         ])
 
     async def test_a_fully_accounted_batch_reports_no_missing_wagers(self):

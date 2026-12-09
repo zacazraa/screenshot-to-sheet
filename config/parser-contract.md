@@ -209,7 +209,7 @@ that disappears. Never invent a value to fill a gap.
 - Conference markets: `Conf Finals [Team]`, `East [Team]`, `West [Team]`,
   `AFC [Team]`, or `NFC [Team]` as appropriate.
   A visible `Western Conference` or `Eastern Conference` championship leg is a
-  conference future—never moneyline. For example, `Western Conference 2025-26`
+  conference future, never moneyline. For example, `Western Conference 2025-26`
   plus `Oklahoma City Thunder` must be `West Thunder`, not `ml Thunder`.
 - Championships: `Championship [Team]` for NBA/WNBA, `Stanley [Team]` for NHL,
   `World Series [Team]` for MLB, `Super Bowl [Team]` for NFL,

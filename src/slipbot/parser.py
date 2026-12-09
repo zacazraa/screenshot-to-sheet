@@ -220,7 +220,7 @@ def _incomplete_parlay_reason(wager: ParsedWager) -> str | None:
         return None
     return (
         f"{wager.expected_leg_count}-leg parlay: only "
-        f"{readable_legs}/{wager.expected_leg_count} legs shown — expand and scroll all legs"
+        f"{readable_legs}/{wager.expected_leg_count} legs shown, expand and scroll all legs"
     )
 
 
